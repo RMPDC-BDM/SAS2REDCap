@@ -1,0 +1,15 @@
+                formatted_fields -- REDCap choice metadata exploded into format-ready start/label pairs
+
+order    field_name  field_type      field_label     form_name  start       label  chbox_order
+    4  age_group     radio       Age Group        demographics  1      Under 18              .
+    4  age_group     radio       Age Group        demographics  2      18 to 64              .
+    4  age_group     radio       Age Group        demographics  3      65 plus               .
+    2  consent_type  checkbox    Consent Type     demographics  1      Written               1
+    2  consent_type  checkbox    Consent Type     demographics  2      Verbal                2
+    2  consent_type  checkbox    Consent Type     demographics  3      Electronic            3
+    1  enroll_site   radio       Enrollment Site  demographics  1      Site A                .
+    1  enroll_site   radio       Enrollment Site  demographics  2      Site B                .
+    1  enroll_site   radio       Enrollment Site  demographics  3      Site C                .
+    3  visit_status  dropdown    Visit Status     followup      1      Scheduled             .
+    3  visit_status  dropdown    Visit Status     followup      2      Completed             .
+    3  visit_status  dropdown    Visit Status     followup      3      Missed                .

@@ -1,0 +1,20 @@
+                                  dsn1 -- first balanced chunk from split(data=mydata)
+
+subjid  site  sex                              dx  age
+S00001  S01   M    Acute_salicylate_overdose        45
+S00002  S01   F    Chronic_acetaminophen_toxicity   62
+S00003  S02   M    Unknown_ingestion                29
+
+                                             dsn2 -- second balanced chunk
+
+subjid  site  sex                        dx  age
+S00004  S02   F    Envenomation               71
+S00005  S03   M    Carbon_monoxide_exposure   38
+S00006  S03   F    Polypharmacy_overdose      54
+
+                                              dsn3 -- third balanced chunk
+
+subjid  site  sex                           dx  age
+S00007  S04   M    Household_chemical_exposure   19
+S00008  S04   F    Opioid_overdose               66
+S00009  S05   M    Pesticide_exposure            33

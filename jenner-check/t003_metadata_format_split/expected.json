@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T23:25:00Z",
+  "_captured_run_id": "r_6761e229f9b643c98504d522633d7d68",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote metadata_splitout (4 rows, 15 columns).",
+    "NOTE: Wrote formatted_fields (12 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

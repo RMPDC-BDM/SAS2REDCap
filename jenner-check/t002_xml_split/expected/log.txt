@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mydata
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote mydata (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dsn1 dsn2 dsn3
+
+NOTE: Multi-output DATA step splits stream into: dsn1 dsn2 dsn3
+
+NOTE: Read 9 rows from mydata.
+NOTE: Wrote dsn1 (3 rows, 5 columns).
+NOTE: Wrote dsn2 (3 rows, 5 columns).
+NOTE: Wrote dsn3 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dsn1
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+NOTE: PROC PRINT data=dsn2
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+NOTE: PROC PRINT data=dsn3
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables

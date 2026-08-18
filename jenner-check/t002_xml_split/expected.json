@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T23:20:00Z",
+  "_captured_run_id": "r_44a0b65b1e3b4b8f816f8b7060a921fa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Multi-output DATA step splits stream into: dsn1 dsn2 dsn3",
+    "NOTE: Wrote dsn1 (3 rows, 5 columns).",
+    "NOTE: Wrote dsn2 (3 rows, 5 columns).",
+    "NOTE: Wrote dsn3 (3 rows, 5 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

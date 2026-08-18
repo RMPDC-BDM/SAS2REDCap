@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_csv_nobs_buildcsv",
+  "source_file": "REDCap_API_Importer_CSV.sas",
+  "source_blob_sha": "098444d468ddb0b49b78324d58d5d7b734800b08",
+  "source_commit": "11827e2034a3469f677c8253f35a4545090da613",
+  "notes": "nobs + buildcsv macros copied verbatim from CSVIMPORT; caller builds a mock 6-row REDCap-ready dataset and splits it into balanced 2-record CSV chunks the same way CSVIMPORT does before POSTing to the REDCap API. calc_CSV/filesize (the size-based branch of the same file) were tried first but depend on FINFO(fid,\"File Size (bytes)\") returning the byte count of a fileref, which Jenner returns blank for -- filed as a regression test instead of shipped in a bundle."
+}
