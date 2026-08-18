@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T23:15:00Z",
+  "_captured_run_id": "r_dba14f3c4a1147c1b5c7d9701b27a44e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: mydata has 6 observations",
+    "NOTE: Exported 2 rows to ./API_IMPORT_CSV/temp_in0.csv.",
+    "NOTE: Exported 2 rows to ./API_IMPORT_CSV/temp_in2.csv.",
+    "NOTE: Exported 2 rows to ./API_IMPORT_CSV/temp_in4.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

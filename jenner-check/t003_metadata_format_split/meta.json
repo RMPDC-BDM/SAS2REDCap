@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_metadata_format_split",
+  "source_file": "RCap_API_Exporter.sas",
+  "source_blob_sha": "5eb3c2715e2daeb6e0ee87096b35475ff8936412",
+  "source_commit": "11827e2034a3469f677c8253f35a4545090da613",
+  "notes": "DATA steps copied verbatim from the metadata-parsing block inside %REDCapToSAS (the pipe-delimited choice-list splitter that turns a REDCap data dictionary export into format-ready start/label pairs for radio/checkbox/dropdown fields, ahead of the proc format cntlin= step). Caller supplies a fully synthetic 4-field mock metadata dataset (field names, forms, choice labels all invented for this test -- not data from any REDCap project, since this repo ships no data files) in place of the live REDCap metadata API export."
+}

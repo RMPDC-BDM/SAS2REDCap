@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_xml_split",
+  "source_file": "REDCap_API_Importer_XML.sas",
+  "source_blob_sha": "8aaaeabddde9e335730b37beb5335eb08a562ad1",
+  "source_commit": "11827e2034a3469f677c8253f35a4545090da613",
+  "notes": "split macro (credited in the original file to a SUGI27 paper) copied verbatim from XMLIMPORT; caller builds a mock 9-row REDCap-ready dataset and splits it into 3 balanced chunks the same way XMLIMPORT does before writing each chunk's XML payload. getvars/writexml/redcapIN (the earlier stage of the same file, which builds the REDCap XML from a dataset) were tried first and hit two distinct Jenner macro-processor bugs (a %global-inside-a-%do-loop-inside-a-macro scoping bug, and an %NRStr(&) masked-ampersand bug triggered when the following literal text matches an in-scope macro parameter name) -- filed as regression tests instead of shipped in a bundle."
+}
